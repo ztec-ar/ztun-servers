@@ -1,0 +1,599 @@
+{
+  "schema_version": 3,
+  "list_version": 2026121506,
+  "issued_at": 1797302883,
+  "expires_at": 1797907683,
+  "profiles": [
+    {
+      "id": "1acf899c60261e19bebb",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "38.143.66.146",
+      "port": 19999,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "latency_ms": 104,
+      "country": "US"
+    },
+    {
+      "id": "cb1b11ba71f55f5e282e",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "23.150.152.38",
+      "port": 19999,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      },
+      "latency_ms": 201,
+      "country": "US"
+    },
+    {
+      "id": "2f42874651c8852b930d",
+      "name": "US",
+      "schema_version": 3,
+      "server": "154.23.160.126",
+      "port": 8444,
+      "settings": {
+        "type": "trojan",
+        "password": "7791bb300c8e7840b29e95b062148425",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": true,
+          "insecure": true,
+          "alpn": []
+        }
+      },
+      "latency_ms": 223,
+      "country": "US"
+    },
+    {
+      "id": "f246afb9045be2547c9a",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "173.244.56.6",
+      "port": 443,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-128-gcm",
+        "password": "shadowsocks"
+      },
+      "latency_ms": 230,
+      "country": "US"
+    },
+    {
+      "id": "92dcd27c7f30949b8c7a",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "108.181.9.202",
+      "port": 443,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "chacha20-ietf-poly1305",
+        "password": "G5p6ww4o67HB"
+      },
+      "latency_ms": 242,
+      "country": "US"
+    },
+    {
+      "id": "ae547636a3bee1041304",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "138.197.89.234",
+      "port": 28960,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "chacha20-ietf-poly1305",
+        "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
+      },
+      "latency_ms": 325,
+      "country": "US"
+    },
+    {
+      "id": "f52e1cf677858b0b1d57",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "15.204.246.111",
+      "port": 5498,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-256-gcm",
+        "password": "lGqs95QkFHo2NV"
+      },
+      "latency_ms": 350,
+      "country": "US"
+    },
+    {
+      "id": "9d93b7b31594ec9e67f5",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "15.204.247.244",
+      "port": 4444,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-256-gcm",
+        "password": "pKEW8JPByTVTLtM"
+      },
+      "latency_ms": 363,
+      "country": "US"
+    },
+    {
+      "id": "2950bb521535b193aa6c",
+      "name": "𔒰‎ ＳＥＧＡＲＯ",
+      "schema_version": 3,
+      "server": "188.164.248.143",
+      "port": 443,
+      "settings": {
+        "type": "vless",
+        "uuid": "49788819-8727-41dc-8b9d-221e45e8ef3c",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/youtube-user1980ai",
+          "host": "youtube-user1980ai.894565.xyz",
+          "headers": {},
+          "max_early_data": 0
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "youtube-user1980ai.894565.xyz",
+          "insecure": false,
+          "alpn": [],
+          "fingerprint": "firefox"
+        }
+      },
+      "latency_ms": 391,
+      "country": "NL"
+    },
+    {
+      "id": "2f143104723a1e3ca1e5",
+      "name": "VLESS-373ms-103",
+      "schema_version": 3,
+      "server": "172.67.188.1",
+      "port": 443,
+      "settings": {
+        "type": "vless",
+        "uuid": "49788819-8727-41dc-8b9d-221e45e8ef3c",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/youtube-user1980ai",
+          "host": "youtube-user1980ai.894565.xyz",
+          "headers": {},
+          "max_early_data": 0
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "youtube-user1980ai.894565.xyz",
+          "insecure": false,
+          "alpn": [],
+          "fingerprint": "chrome"
+        }
+      },
+      "latency_ms": 398
+    },
+    {
+      "id": "7b94f093d2c38c5cd4d3",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "192.99.151.230",
+      "port": 8388,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-256-gcm",
+        "password": "itzvpn@321"
+      },
+      "latency_ms": 412,
+      "country": "CA"
+    },
+    {
+      "id": "1d0cccd4328f23f88064",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "200.102.179.179",
+      "port": 8388,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-256-gcm",
+        "password": "itzvpn@321"
+      },
+      "latency_ms": 437,
+      "country": "US"
+    },
+    {
+      "id": "193787549e337287cb7a",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "8.209.245.25",
+      "port": 5555,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-256-gcm",
+        "password": "123456"
+      },
+      "latency_ms": 448,
+      "country": "JP"
+    },
+    {
+      "id": "df26d5d66024c9164059",
+      "name": "🔒",
+      "schema_version": 3,
+      "server": "57.129.131.200",
+      "port": 4443,
+      "settings": {
+        "type": "vless",
+        "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 489,
+      "country": "GB"
+    },
+    {
+      "id": "ff9a96d1f96ae8879a6c",
+      "name": "[OpenRay] 🌐XX-1054",
+      "schema_version": 3,
+      "server": "logical-kodiak.otter826.click",
+      "port": 443,
+      "settings": {
+        "type": "trojan",
+        "password": "UX82473651",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "logical-kodiak.otter826.click",
+          "insecure": true,
+          "alpn": []
+        }
+      },
+      "latency_ms": 519,
+      "country": "JP"
+    },
+    {
+      "id": "1745acd350a4e229cfc2",
+      "name": "94.177.131.173:443",
+      "schema_version": 3,
+      "server": "94.177.131.173",
+      "port": 443,
+      "settings": {
+        "type": "trojan",
+        "password": "UX82473651",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "logical-kodiak.otter826.click",
+          "insecure": true,
+          "alpn": []
+        }
+      },
+      "latency_ms": 526,
+      "country": "JP"
+    },
+    {
+      "id": "7e0c42a1010465cc8529",
+      "name": "65.109.182.74:8585",
+      "schema_version": 3,
+      "server": "65.109.182.74",
+      "port": 8585,
+      "settings": {
+        "type": "vless",
+        "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 568,
+      "country": "FI"
+    },
+    {
+      "id": "27519e4b151d45dd3a99",
+      "name": "🇩🇪 [640.3ms +/-3ms] vless-2094875787",
+      "schema_version": 3,
+      "server": "159.195.207.238",
+      "port": 49313,
+      "settings": {
+        "type": "vless",
+        "uuid": "855c7aaa-e7d6-463e-971e-d36032744428",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 618,
+      "country": "DE"
+    },
+    {
+      "id": "b88ffd7d6a3fa999e099",
+      "name": "Notorgames_0",
+      "schema_version": 3,
+      "server": "152.69.226.63",
+      "port": 25555,
+      "settings": {
+        "type": "vless",
+        "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/",
+          "headers": {},
+          "max_early_data": 0
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 687,
+      "country": "KR"
+    },
+    {
+      "id": "d0e5809c48273e0018fd",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "jpa.123069.xyz",
+      "port": 53758,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-128-gcm",
+        "password": "Bwlqh7GcFB"
+      },
+      "latency_ms": 695,
+      "country": "JP"
+    },
+    {
+      "id": "87114176f667586cf5bb",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "168.138.205.100",
+      "port": 53758,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-128-gcm",
+        "password": "Bwlqh7GcFB"
+      },
+      "latency_ms": 699,
+      "country": "JP"
+    },
+    {
+      "id": "92299b85373f88a86122",
+      "name": "🇻🇳",
+      "schema_version": 3,
+      "server": "150.95.109.109",
+      "port": 2086,
+      "settings": {
+        "type": "vless",
+        "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 702,
+      "country": "VN"
+    },
+    {
+      "id": "3f26804ada5b3d2c86d1",
+      "name": "Notorgames_0",
+      "schema_version": 3,
+      "server": "191.217.215.228",
+      "port": 2096,
+      "settings": {
+        "type": "vless",
+        "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/cdn/v3/live",
+          "headers": {},
+          "max_early_data": 0
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "st3b6e5.rumedia-cdn.com",
+          "insecure": false,
+          "alpn": [],
+          "fingerprint": "firefox"
+        }
+      },
+      "latency_ms": 802,
+      "country": "DE"
+    },
+    {
+      "id": "b98e8856d38369a6fa7f",
+      "name": "🇸🇦",
+      "schema_version": 3,
+      "server": "platform128.golnamakcert.top",
+      "port": 80,
+      "settings": {
+        "type": "vless",
+        "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/platform128",
+          "host": "platform128.halalkhor.info",
+          "headers": {},
+          "max_early_data": 0
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 900,
+      "country": "MY"
+    },
+    {
+      "id": "f2c11822e6b2add9acd6",
+      "name": "Ztun-ss",
+      "schema_version": 3,
+      "server": "8.216.15.30",
+      "port": 5555,
+      "settings": {
+        "type": "shadowsocks",
+        "method": "aes-256-gcm",
+        "password": "123456"
+      },
+      "latency_ms": 1083,
+      "country": "JP"
+    },
+    {
+      "id": "90eaf3aed5981dee0157",
+      "name": "🔒",
+      "schema_version": 3,
+      "server": "84.235.244.108",
+      "port": 22573,
+      "settings": {
+        "type": "vless",
+        "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/",
+          "host": "uae.unixzone.us",
+          "headers": {},
+          "max_early_data": 0
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 1183,
+      "country": "AE"
+    },
+    {
+      "id": "d3954ce35c234cd2e26d",
+      "name": "Notorgames_0",
+      "schema_version": 3,
+      "server": "uae.unixzone.us",
+      "port": 22573,
+      "settings": {
+        "type": "vless",
+        "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/",
+          "host": "uae.unixzone.us",
+          "headers": {},
+          "max_early_data": 0
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 1222,
+      "country": "AE"
+    },
+    {
+      "id": "60486d69ef037f2427f5",
+      "name": "104.16.80.73:8080",
+      "schema_version": 3,
+      "server": "104.16.80.73",
+      "port": 8080,
+      "settings": {
+        "type": "vless",
+        "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/",
+          "host": "free.nadun.store",
+          "headers": {},
+          "max_early_data": 0
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 1351
+    },
+    {
+      "id": "14ec7666ca6d95515ba6",
+      "name": "156.226.174.41:3232",
+      "schema_version": 3,
+      "server": "156.226.174.41",
+      "port": 3232,
+      "settings": {
+        "type": "trojan",
+        "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "t29.emnode.top",
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 1650,
+      "country": "DE"
+    },
+    {
+      "id": "35cd5d657981c42c7584",
+      "name": "SC🇸🇨",
+      "schema_version": 3,
+      "server": "t29.emnode.top",
+      "port": 3232,
+      "settings": {
+        "type": "trojan",
+        "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "t29.emnode.top",
+          "insecure": false,
+          "alpn": [],
+          "fingerprint": "chrome"
+        }
+      },
+      "latency_ms": 1666,
+      "country": "DE"
+    }
+  ],
+  "signature": "MB4y5wD86sF569iRGXO34kOAIOJQRLT1FbM6Ziujeu5M6bZx9Xi7BRrwGfWu5OKCKPoPMFlxHlrYbE9M9w+bBA=="
+}
