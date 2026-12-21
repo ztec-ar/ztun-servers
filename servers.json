@@ -1051,3 +1051,55 @@
     {
       "id": "03927c00e8954f294cf9",
       "name": "Hong Kong · 443",
+      "schema_version": 3,
+      "server": "8d3887t.nl25.h1clayd.shop",
+      "port": 443,
+      "settings": {
+        "type": "vless",
+        "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
+        "tls": {
+          "enabled": true,
+          "server_name": "8d3887t.nl25.h1clayd.shop",
+          "insecure": true,
+          "fingerprint": "chrome",
+          "reality": {
+            "public_key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM",
+            "short_id": "3c32e1d148f1b29c"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 968,
+      "country": "HK"
+    },
+    {
+      "id": "24dd5c45ec564d381fe1",
+      "name": "Australia · 443",
+      "schema_version": 3,
+      "server": "196.242.10.27",
+      "port": 443,
+      "settings": {
+        "type": "vless",
+        "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
+        "tls": {
+          "enabled": true,
+          "server_name": "8d3887t.nl25.h1clayd.shop",
+          "insecure": true,
+          "fingerprint": "chrome",
+          "reality": {
+            "public_key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM",
+            "short_id": "3c32e1d148f1b29c"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 1011,
+      "country": "AU"
+    }
+  ],
+  "signature": "rPFPMKEMjZBJXWdgh/+rSmxk5RefFtBPpy+djU0U1DlxDWFp9PHEhMObN+n/rHNeeIEVMILrlyJ/7LunrWQPCg=="
+}
