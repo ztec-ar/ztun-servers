@@ -1,61 +1,34 @@
 {
   "schema_version": 3,
-  "list_version": 2026121517,
-  "issued_at": 1797910056,
-  "expires_at": 1800502056,
+  "list_version": 2026121518,
+  "issued_at": 1798002413,
+  "expires_at": 1800594413,
   "profiles": [
     {
-      "id": "03c92861c0afd101fc08",
-      "name": "United States · 23576",
+      "id": "7c639255556e69a6dffe",
+      "name": "United States · 443",
       "schema_version": 3,
-      "server": "15.204.97.216",
-      "port": 23576,
+      "server": "23.238.110.6",
+      "port": 443,
       "settings": {
         "type": "vless",
-        "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "uuid": "052ff513-0ecd-42cd-b724-190fb42c67b4",
         "flow": "xtls-rprx-vision",
         "tls": {
           "enabled": true,
-          "server_name": "fuck.rkn",
+          "server_name": "apple.com",
           "insecure": true,
           "fingerprint": "chrome",
           "reality": {
-            "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "short_id": "01"
+            "public_key": "1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs",
+            "short_id": "b53f8b8c"
           }
         },
         "transport": {
           "type": "tcp"
         }
       },
-      "latency_ms": 91,
-      "country": "US"
-    },
-    {
-      "id": "ce770d5a3d134a72dd37",
-      "name": "United States · 23576",
-      "schema_version": 3,
-      "server": "15.204.97.219",
-      "port": 23576,
-      "settings": {
-        "type": "vless",
-        "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "fuck.rkn",
-          "insecure": true,
-          "fingerprint": "random",
-          "reality": {
-            "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "short_id": ""
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 95,
+      "latency_ms": 83,
       "country": "US"
     },
     {
@@ -82,34 +55,61 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 202,
+      "latency_ms": 141,
       "country": "US"
     },
     {
-      "id": "7c639255556e69a6dffe",
-      "name": "United States · 443",
+      "id": "ce770d5a3d134a72dd37",
+      "name": "United States · 23576",
       "schema_version": 3,
-      "server": "23.238.110.6",
-      "port": 443,
+      "server": "15.204.97.219",
+      "port": 23576,
       "settings": {
         "type": "vless",
-        "uuid": "052ff513-0ecd-42cd-b724-190fb42c67b4",
+        "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
         "flow": "xtls-rprx-vision",
         "tls": {
           "enabled": true,
-          "server_name": "apple.com",
+          "server_name": "fuck.rkn",
           "insecure": true,
-          "fingerprint": "chrome",
+          "fingerprint": "random",
           "reality": {
-            "public_key": "1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs",
-            "short_id": "b53f8b8c"
+            "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "short_id": ""
           }
         },
         "transport": {
           "type": "tcp"
         }
       },
-      "latency_ms": 208,
+      "latency_ms": 230,
+      "country": "US"
+    },
+    {
+      "id": "03c92861c0afd101fc08",
+      "name": "United States · 23576",
+      "schema_version": 3,
+      "server": "15.204.97.216",
+      "port": 23576,
+      "settings": {
+        "type": "vless",
+        "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "fuck.rkn",
+          "insecure": true,
+          "fingerprint": "chrome",
+          "reality": {
+            "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "short_id": "01"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 233,
       "country": "US"
     },
     {
@@ -130,8 +130,30 @@
           "alpn": []
         }
       },
-      "latency_ms": 232,
+      "latency_ms": 371,
       "country": "US"
+    },
+    {
+      "id": "df26d5d66024c9164059",
+      "name": "🔒",
+      "schema_version": 3,
+      "server": "57.129.131.200",
+      "port": 4443,
+      "settings": {
+        "type": "vless",
+        "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 458,
+      "country": "GB"
     },
     {
       "id": "f312f8e7eb044c7f6ddb",
@@ -157,8 +179,52 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 427,
+      "latency_ms": 494,
       "country": "HK"
+    },
+    {
+      "id": "1745acd350a4e229cfc2",
+      "name": "94.177.131.173:443",
+      "schema_version": 3,
+      "server": "94.177.131.173",
+      "port": 443,
+      "settings": {
+        "type": "trojan",
+        "password": "UX82473651",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "logical-kodiak.otter826.click",
+          "insecure": true,
+          "alpn": []
+        }
+      },
+      "latency_ms": 519,
+      "country": "JP"
+    },
+    {
+      "id": "27519e4b151d45dd3a99",
+      "name": "🇩🇪 [640.3ms +/-3ms] vless-2094875787",
+      "schema_version": 3,
+      "server": "159.195.207.238",
+      "port": 49313,
+      "settings": {
+        "type": "vless",
+        "uuid": "855c7aaa-e7d6-463e-971e-d36032744428",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 525,
+      "country": "DE"
     },
     {
       "id": "d14e28618b27fd6a0b31",
@@ -184,7 +250,7 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 436,
+      "latency_ms": 527,
       "country": "JP"
     },
     {
@@ -211,73 +277,7 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 494,
-      "country": "JP"
-    },
-    {
-      "id": "27519e4b151d45dd3a99",
-      "name": "🇩🇪 [640.3ms +/-3ms] vless-2094875787",
-      "schema_version": 3,
-      "server": "159.195.207.238",
-      "port": 49313,
-      "settings": {
-        "type": "vless",
-        "uuid": "855c7aaa-e7d6-463e-971e-d36032744428",
-        "packet_encoding": "xudp",
-        "transport": {
-          "type": "tcp"
-        },
-        "tls": {
-          "enabled": false,
-          "insecure": false,
-          "alpn": []
-        }
-      },
-      "latency_ms": 496,
-      "country": "DE"
-    },
-    {
-      "id": "df26d5d66024c9164059",
-      "name": "🔒",
-      "schema_version": 3,
-      "server": "57.129.131.200",
-      "port": 4443,
-      "settings": {
-        "type": "vless",
-        "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872",
-        "packet_encoding": "xudp",
-        "transport": {
-          "type": "tcp"
-        },
-        "tls": {
-          "enabled": false,
-          "insecure": false,
-          "alpn": []
-        }
-      },
-      "latency_ms": 505,
-      "country": "GB"
-    },
-    {
-      "id": "1745acd350a4e229cfc2",
-      "name": "94.177.131.173:443",
-      "schema_version": 3,
-      "server": "94.177.131.173",
-      "port": 443,
-      "settings": {
-        "type": "trojan",
-        "password": "UX82473651",
-        "transport": {
-          "type": "tcp"
-        },
-        "tls": {
-          "enabled": true,
-          "server_name": "logical-kodiak.otter826.click",
-          "insecure": true,
-          "alpn": []
-        }
-      },
-      "latency_ms": 529,
+      "latency_ms": 539,
       "country": "JP"
     },
     {
@@ -304,165 +304,8 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 530,
+      "latency_ms": 556,
       "country": "JP"
-    },
-    {
-      "id": "ff9a96d1f96ae8879a6c",
-      "name": "[OpenRay] 🌐XX-1054",
-      "schema_version": 3,
-      "server": "logical-kodiak.otter826.click",
-      "port": 443,
-      "settings": {
-        "type": "trojan",
-        "password": "UX82473651",
-        "transport": {
-          "type": "tcp"
-        },
-        "tls": {
-          "enabled": true,
-          "server_name": "logical-kodiak.otter826.click",
-          "insecure": true,
-          "alpn": []
-        }
-      },
-      "latency_ms": 558,
-      "country": "JP"
-    },
-    {
-      "id": "10ab909335c3f942734e",
-      "name": "France · 52014",
-      "schema_version": 3,
-      "server": "167.17.64.42",
-      "port": 52014,
-      "settings": {
-        "type": "vless",
-        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "cloudflare.com",
-          "insecure": true,
-          "fingerprint": "firefox",
-          "reality": {
-            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "short_id": "d4b7e8c1a9f2b3e5"
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 612,
-      "country": "FR"
-    },
-    {
-      "id": "9db7645b6f07db60ad1a",
-      "name": "France · 52014",
-      "schema_version": 3,
-      "server": "167.17.64.176",
-      "port": 52014,
-      "settings": {
-        "type": "vless",
-        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "cloudflare.com",
-          "insecure": true,
-          "fingerprint": "safari",
-          "reality": {
-            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "short_id": "d4b7e8c1a9f2b3e5"
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 626,
-      "country": "FR"
-    },
-    {
-      "id": "e1c65510d257e6bd1cc6",
-      "name": "France · 23576",
-      "schema_version": 3,
-      "server": "62.210.91.2",
-      "port": 23576,
-      "settings": {
-        "type": "vless",
-        "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "fuck.rkn",
-          "insecure": true,
-          "fingerprint": "chrome",
-          "reality": {
-            "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "short_id": ""
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 630,
-      "country": "FR"
-    },
-    {
-      "id": "4acedbf4212fadb02e89",
-      "name": "France · 23576",
-      "schema_version": 3,
-      "server": "62.210.91.10",
-      "port": 23576,
-      "settings": {
-        "type": "vless",
-        "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "fuck.rkn",
-          "insecure": true,
-          "fingerprint": "chrome",
-          "reality": {
-            "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "short_id": "01"
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 660,
-      "country": "FR"
-    },
-    {
-      "id": "e6818922c25266f35c74",
-      "name": "France · 443",
-      "schema_version": 3,
-      "server": "edge.bookmai.com",
-      "port": 443,
-      "settings": {
-        "type": "vless",
-        "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "mother-earth.fyi",
-          "insecure": true,
-          "fingerprint": "edge",
-          "reality": {
-            "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-            "short_id": ""
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 676,
-      "country": "FR"
     },
     {
       "id": "7f6c2e420cb8752d7f6a",
@@ -488,7 +331,7 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 677,
+      "latency_ms": 578,
       "country": "NL"
     },
     {
@@ -515,8 +358,143 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 678,
+      "latency_ms": 579,
       "country": "DE"
+    },
+    {
+      "id": "4acedbf4212fadb02e89",
+      "name": "France · 23576",
+      "schema_version": 3,
+      "server": "62.210.91.10",
+      "port": 23576,
+      "settings": {
+        "type": "vless",
+        "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "fuck.rkn",
+          "insecure": true,
+          "fingerprint": "chrome",
+          "reality": {
+            "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "short_id": "01"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 580,
+      "country": "FR"
+    },
+    {
+      "id": "e1c65510d257e6bd1cc6",
+      "name": "France · 23576",
+      "schema_version": 3,
+      "server": "62.210.91.2",
+      "port": 23576,
+      "settings": {
+        "type": "vless",
+        "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "fuck.rkn",
+          "insecure": true,
+          "fingerprint": "chrome",
+          "reality": {
+            "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "short_id": ""
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 581,
+      "country": "FR"
+    },
+    {
+      "id": "9db7645b6f07db60ad1a",
+      "name": "France · 52014",
+      "schema_version": 3,
+      "server": "167.17.64.176",
+      "port": 52014,
+      "settings": {
+        "type": "vless",
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "cloudflare.com",
+          "insecure": true,
+          "fingerprint": "safari",
+          "reality": {
+            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "short_id": "d4b7e8c1a9f2b3e5"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 601,
+      "country": "FR"
+    },
+    {
+      "id": "10ab909335c3f942734e",
+      "name": "France · 52014",
+      "schema_version": 3,
+      "server": "167.17.64.42",
+      "port": 52014,
+      "settings": {
+        "type": "vless",
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "cloudflare.com",
+          "insecure": true,
+          "fingerprint": "firefox",
+          "reality": {
+            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "short_id": "d4b7e8c1a9f2b3e5"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 611,
+      "country": "FR"
+    },
+    {
+      "id": "e6818922c25266f35c74",
+      "name": "France · 443",
+      "schema_version": 3,
+      "server": "edge.bookmai.com",
+      "port": 443,
+      "settings": {
+        "type": "vless",
+        "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "mother-earth.fyi",
+          "insecure": true,
+          "fingerprint": "edge",
+          "reality": {
+            "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+            "short_id": ""
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 623,
+      "country": "FR"
     },
     {
       "id": "52b1ea4c5bb3b528a3ef",
@@ -542,7 +520,7 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 688,
+      "latency_ms": 663,
       "country": "DE"
     },
     {
@@ -569,35 +547,8 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 703,
+      "latency_ms": 669,
       "country": "DE"
-    },
-    {
-      "id": "25158ba8b5a4f397b053",
-      "name": "Singapore · 443",
-      "schema_version": 3,
-      "server": "163.128.99.186",
-      "port": 443,
-      "settings": {
-        "type": "vless",
-        "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "www.apple.com",
-          "insecure": true,
-          "fingerprint": "safari",
-          "reality": {
-            "public_key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
-            "short_id": "52cec7b7cc6880ad"
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 707,
-      "country": "SG"
     },
     {
       "id": "4d8c9daecf08e207c02f",
@@ -623,61 +574,7 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 716,
-      "country": "SE"
-    },
-    {
-      "id": "b89b2bfe1d28d7e97196",
-      "name": "Poland · 443",
-      "schema_version": 3,
-      "server": "201.58.190.223",
-      "port": 443,
-      "settings": {
-        "type": "vless",
-        "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "lesson7.schoolpizorbz.xyz",
-          "insecure": true,
-          "fingerprint": "firefox",
-          "reality": {
-            "public_key": "GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE",
-            "short_id": "2e3656d5425ca623"
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 741,
-      "country": "PL"
-    },
-    {
-      "id": "1548093a0776efbab76c",
-      "name": "Sweden · 52014",
-      "schema_version": 3,
-      "server": "62.93.166.168",
-      "port": 52014,
-      "settings": {
-        "type": "vless",
-        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "cloudflare.com",
-          "insecure": true,
-          "fingerprint": "chrome",
-          "reality": {
-            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "short_id": "d4b7e8c1a9f2b3e5"
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 742,
+      "latency_ms": 672,
       "country": "SE"
     },
     {
@@ -704,8 +601,82 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 747,
+      "latency_ms": 693,
       "country": "SE"
+    },
+    {
+      "id": "1548093a0776efbab76c",
+      "name": "Sweden · 52014",
+      "schema_version": 3,
+      "server": "62.93.166.168",
+      "port": 52014,
+      "settings": {
+        "type": "vless",
+        "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "cloudflare.com",
+          "insecure": true,
+          "fingerprint": "chrome",
+          "reality": {
+            "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "short_id": "d4b7e8c1a9f2b3e5"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 705,
+      "country": "SE"
+    },
+    {
+      "id": "b88ffd7d6a3fa999e099",
+      "name": "Notorgames_0",
+      "schema_version": 3,
+      "server": "152.69.226.63",
+      "port": 25555,
+      "settings": {
+        "type": "vless",
+        "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "ws",
+          "path": "/",
+          "headers": {},
+          "max_early_data": 0
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 717,
+      "country": "KR"
+    },
+    {
+      "id": "92299b85373f88a86122",
+      "name": "🇻🇳",
+      "schema_version": 3,
+      "server": "150.95.109.109",
+      "port": 2086,
+      "settings": {
+        "type": "vless",
+        "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b",
+        "packet_encoding": "xudp",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": false,
+          "insecure": false,
+          "alpn": []
+        }
+      },
+      "latency_ms": 720,
+      "country": "VN"
     },
     {
       "id": "c9a34f9afe4cc1840b6f",
@@ -731,60 +702,35 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 756,
+      "latency_ms": 724,
       "country": "IT"
     },
     {
-      "id": "b88ffd7d6a3fa999e099",
-      "name": "Notorgames_0",
+      "id": "b89b2bfe1d28d7e97196",
+      "name": "Poland · 443",
       "schema_version": 3,
-      "server": "152.69.226.63",
-      "port": 25555,
-      "settings": {
-        "type": "vless",
-        "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-        "packet_encoding": "xudp",
-        "transport": {
-          "type": "ws",
-          "path": "/",
-          "headers": {},
-          "max_early_data": 0
-        },
-        "tls": {
-          "enabled": false,
-          "insecure": false,
-          "alpn": []
-        }
-      },
-      "latency_ms": 758,
-      "country": "KR"
-    },
-    {
-      "id": "c27e4527ea599b28795d",
-      "name": "Latvia · 443",
-      "schema_version": 3,
-      "server": "72.56.53.26",
+      "server": "201.58.190.223",
       "port": 443,
       "settings": {
         "type": "vless",
-        "uuid": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
+        "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
         "flow": "xtls-rprx-vision",
         "tls": {
           "enabled": true,
-          "server_name": "status74.killershop.shop",
+          "server_name": "lesson7.schoolpizorbz.xyz",
           "insecure": true,
-          "fingerprint": "chrome",
+          "fingerprint": "firefox",
           "reality": {
-            "public_key": "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8",
-            "short_id": "1b2a3f"
+            "public_key": "GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE",
+            "short_id": "2e3656d5425ca623"
           }
         },
         "transport": {
           "type": "tcp"
         }
       },
-      "latency_ms": 775,
-      "country": "LV"
+      "latency_ms": 758,
+      "country": "PL"
     },
     {
       "id": "5b4515e7102c958935db",
@@ -810,8 +756,35 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 811,
+      "latency_ms": 773,
       "country": "SG"
+    },
+    {
+      "id": "aa220ba73fecceccf24f",
+      "name": "United Kingdom · 443",
+      "schema_version": 3,
+      "server": "161.97.160.224",
+      "port": 443,
+      "settings": {
+        "type": "vless",
+        "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "passport.yandex.ru",
+          "insecure": true,
+          "fingerprint": "firefox",
+          "reality": {
+            "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
+            "short_id": "e6"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 773,
+      "country": "GB"
     },
     {
       "id": "2a3cb8ed185ff4be2da8",
@@ -837,7 +810,110 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 819,
+      "latency_ms": 785,
+      "country": "SG"
+    },
+    {
+      "id": "c27e4527ea599b28795d",
+      "name": "Latvia · 443",
+      "schema_version": 3,
+      "server": "72.56.53.26",
+      "port": 443,
+      "settings": {
+        "type": "vless",
+        "uuid": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "status74.killershop.shop",
+          "insecure": true,
+          "fingerprint": "chrome",
+          "reality": {
+            "public_key": "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8",
+            "short_id": "1b2a3f"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 794,
+      "country": "LV"
+    },
+    {
+      "id": "9fb2f3335afb53d810f3",
+      "name": "The Netherlands · 443",
+      "schema_version": 3,
+      "server": "48.102.167.68",
+      "port": 443,
+      "settings": {
+        "type": "vless",
+        "uuid": "9f6cb107-93db-4b1a-baf8-8b557d9f0921",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "www.asus.com",
+          "insecure": true,
+          "fingerprint": "firefox",
+          "reality": {
+            "public_key": "JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8",
+            "short_id": "b79e34c67850ba15"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 795,
+      "country": "NL"
+    },
+    {
+      "id": "ff9a96d1f96ae8879a6c",
+      "name": "[OpenRay] 🌐XX-1054",
+      "schema_version": 3,
+      "server": "logical-kodiak.otter826.click",
+      "port": 443,
+      "settings": {
+        "type": "trojan",
+        "password": "UX82473651",
+        "transport": {
+          "type": "tcp"
+        },
+        "tls": {
+          "enabled": true,
+          "server_name": "logical-kodiak.otter826.click",
+          "insecure": true,
+          "alpn": []
+        }
+      },
+      "latency_ms": 797,
+      "country": "JP"
+    },
+    {
+      "id": "25158ba8b5a4f397b053",
+      "name": "Singapore · 443",
+      "schema_version": 3,
+      "server": "163.128.99.186",
+      "port": 443,
+      "settings": {
+        "type": "vless",
+        "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "www.apple.com",
+          "insecure": true,
+          "fingerprint": "safari",
+          "reality": {
+            "public_key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
+            "short_id": "52cec7b7cc6880ad"
+          }
+        },
+        "transport": {
+          "type": "tcp"
+        }
+      },
+      "latency_ms": 813,
       "country": "SG"
     },
     {
@@ -864,83 +940,8 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 849,
+      "latency_ms": 846,
       "country": "RO"
-    },
-    {
-      "id": "92299b85373f88a86122",
-      "name": "🇻🇳",
-      "schema_version": 3,
-      "server": "150.95.109.109",
-      "port": 2086,
-      "settings": {
-        "type": "vless",
-        "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b",
-        "packet_encoding": "xudp",
-        "transport": {
-          "type": "tcp"
-        },
-        "tls": {
-          "enabled": false,
-          "insecure": false,
-          "alpn": []
-        }
-      },
-      "latency_ms": 853,
-      "country": "VN"
-    },
-    {
-      "id": "aa220ba73fecceccf24f",
-      "name": "United Kingdom · 443",
-      "schema_version": 3,
-      "server": "161.97.160.224",
-      "port": 443,
-      "settings": {
-        "type": "vless",
-        "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "passport.yandex.ru",
-          "insecure": true,
-          "fingerprint": "firefox",
-          "reality": {
-            "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
-            "short_id": "e6"
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 863,
-      "country": "GB"
-    },
-    {
-      "id": "03927c00e8954f294cf9",
-      "name": "Hong Kong · 443",
-      "schema_version": 3,
-      "server": "8d3887t.nl25.h1clayd.shop",
-      "port": 443,
-      "settings": {
-        "type": "vless",
-        "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
-        "tls": {
-          "enabled": true,
-          "server_name": "8d3887t.nl25.h1clayd.shop",
-          "insecure": true,
-          "fingerprint": "chrome",
-          "reality": {
-            "public_key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM",
-            "short_id": "3c32e1d148f1b29c"
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 875,
-      "country": "HK"
     },
     {
       "id": "8443bba4ccb45bc251df",
@@ -966,7 +967,7 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 912,
+      "latency_ms": 927,
       "country": "FR"
     },
     {
@@ -993,35 +994,8 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 923,
+      "latency_ms": 1209,
       "country": "CA"
-    },
-    {
-      "id": "9fb2f3335afb53d810f3",
-      "name": "The Netherlands · 443",
-      "schema_version": 3,
-      "server": "48.102.167.68",
-      "port": 443,
-      "settings": {
-        "type": "vless",
-        "uuid": "9f6cb107-93db-4b1a-baf8-8b557d9f0921",
-        "flow": "xtls-rprx-vision",
-        "tls": {
-          "enabled": true,
-          "server_name": "www.asus.com",
-          "insecure": true,
-          "fingerprint": "firefox",
-          "reality": {
-            "public_key": "JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8",
-            "short_id": "b79e34c67850ba15"
-          }
-        },
-        "transport": {
-          "type": "tcp"
-        }
-      },
-      "latency_ms": 972,
-      "country": "NL"
     },
     {
       "id": "24dd5c45ec564d381fe1",
@@ -1046,9 +1020,9 @@
           "type": "tcp"
         }
       },
-      "latency_ms": 1219,
+      "latency_ms": 1496,
       "country": "AU"
     }
   ],
-  "signature": "miqLdebbqWZ9g9o67YEmmN3VEVEdGXSaTdZc+Aq5eOfHsmKr6wImnkiCO8HBVkPnuVIYQkHyF8CVLKtDE4cSCw=="
+  "signature": "W151EJQmdKs1ZxEx4MIazD8Pfi5OkIdsQlrW/or0VhMtrCnWDNmAuvKD+p72EFsqxFgFdst3Fiy2FjCmQCQoCg=="
 }
